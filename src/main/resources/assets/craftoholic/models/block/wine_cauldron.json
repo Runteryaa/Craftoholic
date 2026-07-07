@@ -1,0 +1,67 @@
+{
+  "textures": {
+    "particle": "minecraft:block/cauldron_side",
+    "inside": "minecraft:block/cauldron_inner",
+    "bottom": "minecraft:block/cauldron_inner",
+    "side": "minecraft:block/cauldron_side",
+    "top": "minecraft:block/cauldron_top",
+    "content": "minecraft:block/water_still"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 3, 16],
+      "faces": {
+        "north": {"uv": [0, 13, 16, 16], "texture": "#side"},
+        "east": {"uv": [0, 13, 16, 16], "texture": "#side"},
+        "south": {"uv": [0, 13, 16, 16], "texture": "#side"},
+        "west": {"uv": [0, 13, 16, 16], "texture": "#side"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#inside"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#bottom"}
+      }
+    },
+    {
+      "from": [0, 3, 0],
+      "to": [16, 16, 2],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 13], "texture": "#side"},
+        "south": {"uv": [0, 0, 16, 13], "texture": "#inside"},
+        "up": {"uv": [0, 0, 16, 2], "texture": "#top"}
+      }
+    },
+    {
+      "from": [0, 3, 14],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 13], "texture": "#inside"},
+        "south": {"uv": [0, 0, 16, 13], "texture": "#side"},
+        "up": {"uv": [0, 14, 16, 16], "texture": "#top"}
+      }
+    },
+    {
+      "from": [0, 3, 2],
+      "to": [2, 16, 14],
+      "faces": {
+        "west": {"uv": [2, 0, 14, 13], "texture": "#side"},
+        "east": {"uv": [2, 0, 14, 13], "texture": "#inside"},
+        "up": {"uv": [0, 2, 2, 14], "texture": "#top"}
+      }
+    },
+    {
+      "from": [14, 3, 2],
+      "to": [16, 16, 14],
+      "faces": {
+        "west": {"uv": [2, 0, 14, 13], "texture": "#inside"},
+        "east": {"uv": [2, 0, 14, 13], "texture": "#side"},
+        "up": {"uv": [14, 2, 16, 14], "texture": "#top"}
+      }
+    },
+    {
+      "from": [2, 14, 2],
+      "to": [14, 14.001, 14],
+      "faces": {
+        "up": {"uv": [2, 2, 14, 14], "texture": "#content", "tintindex": 0}
+      }
+    }
+  ]
+}

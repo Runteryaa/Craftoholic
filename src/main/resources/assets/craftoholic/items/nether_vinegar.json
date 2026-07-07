@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "craftoholic:item/nether_vinegar",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "craftoholic:beverage",
+        "default": -10218976
+      }
+    ]
+  }
+}

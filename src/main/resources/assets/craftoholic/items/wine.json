@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "craftoholic:item/wine",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "craftoholic:beverage",
+        "default": -2554839
+      }
+    ]
+  }
+}

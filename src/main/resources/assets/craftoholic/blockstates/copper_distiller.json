@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "craftoholic:block/copper_distiller" },
+    "facing=east": { "model": "craftoholic:block/copper_distiller", "y": 90 },
+    "facing=south": { "model": "craftoholic:block/copper_distiller", "y": 180 },
+    "facing=west": { "model": "craftoholic:block/copper_distiller", "y": 270 }
+  }
+}

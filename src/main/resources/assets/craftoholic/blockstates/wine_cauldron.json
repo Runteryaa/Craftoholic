@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "frozen=false": { "model": "craftoholic:block/wine_cauldron" },
+    "frozen=true": { "model": "craftoholic:block/frozen_wine_cauldron" }
+  }
+}

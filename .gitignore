@@ -1,0 +1,20 @@
+# Gradle / Build
+.gradle/
+build/
+out/
+*.log
+
+# IDE / Editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Antigravity / Agents
+.agents/
+*.lnk
+
+# OS
+.DS_Store
+Thumbs.db

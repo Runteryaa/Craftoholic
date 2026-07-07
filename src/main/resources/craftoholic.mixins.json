@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.runterya.craftoholic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "client.ItemTintSourcesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "craftoholic:block/distiller_top",
+    "side": "craftoholic:block/distiller_side"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "bottom": "craftoholic:block/aging_barrel_bottom",
+    "top": "craftoholic:block/aging_barrel_top",
+    "side": "craftoholic:block/aging_barrel_side",
+    "particle": "craftoholic:block/aging_barrel_side"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#bottom" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#side", "rotation": 0 },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#side", "rotation": 0 },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#side", "rotation": 90 },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#side", "rotation": 270 }
+      }
+    }
+  ]
+}
