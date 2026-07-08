@@ -131,9 +131,5 @@ public class AgingBarrelScreen extends AbstractContainerScreen<AgingBarrelScreen
     @Override
     protected void extractTooltip(GuiGraphicsExtractor extractor, int mouseX, int mouseY) {
         super.extractTooltip(extractor, mouseX, mouseY);
-        if (this.hoveredSlot != null && !this.hoveredSlot.hasItem() && this.menu.slots.indexOf(this.hoveredSlot) < 5) {
-            Component hint = Component.literal("§dWine Aging Slot\n§7Put Wine or Beer bottles here to age.\n§eTip: More bottles = faster quality gain!");
-            extractor.setTooltipForNextFrame(this.font, hint, mouseX, mouseY);
-        }
     }
 }

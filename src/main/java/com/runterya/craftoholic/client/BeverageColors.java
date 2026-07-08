@@ -16,8 +16,8 @@ public class BeverageColors {
             return 0xD90429; // Default wine red
         }
         String type = props.wineType().toLowerCase();
+        if (type.contains("glow")) return 0xFF6F00;       // Bright Glowing Orange
         if (type.contains("sweet_berr")) return 0x9D0208; // Deep Ruby Red
-        if (type.contains("glow_berr")) return 0xFFBA08;  // Glowing Orange-Yellow
         if (type.contains("melon")) return 0x38B000;      // Melon Green
         if (type.contains("chorus")) return 0x7209B7;     // Mystic Purple
         if (type.contains("apple")) return 0xE63946;      // Crimson Apple

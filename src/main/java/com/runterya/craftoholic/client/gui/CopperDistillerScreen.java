@@ -83,19 +83,15 @@ public class CopperDistillerScreen extends AbstractContainerScreen<CopperDistill
         extractor.fill(outX + 2, outY + 2, outX + 18, outY + 18, COLOR_SLOT_MID);
 
         // === Flame Burn Meter (between input slot 0 and fuel slot 1) ===
-        int flameX = x + 57;
-        int flameY = y + 38;
-        int flameW = 14;
-        int flameH = 12;
-        extractor.fill(flameX, flameY, flameX + flameW, flameY + flameH, COLOR_PROG_BG);
-        extractor.fill(flameX + 1, flameY + 1, flameX + flameW - 1, flameY + flameH - 1, COLOR_PROG_TRACK);
+        int flameX = x + 58;
+        int flameY = y + 37;
 
         if (this.menu.isLit()) {
             int maxFuel = Math.max(1, this.menu.getMaxFuelTicks());
             int fuel = Math.min(maxFuel, Math.max(0, this.menu.getFuelTicks()));
-            int fillHeight = Math.min(flameH - 2, (int)((float)(flameH - 2) * (float) fuel / (float) maxFuel));
+            int fillHeight = Math.min(14, (int)((float)14 * (float) fuel / (float) maxFuel));
             if (fillHeight > 0) {
-                extractor.fill(flameX + 1, flameY + flameH - 1 - fillHeight, flameX + flameW - 1, flameY + flameH - 1, COLOR_FLAME);
+                extractor.blitSprite(net.minecraft.client.renderer.RenderPipelines.GUI_TEXTURED, net.minecraft.resources.Identifier.withDefaultNamespace("container/furnace/lit_progress"), 14, 14, 0, 14 - fillHeight, flameX, flameY + 14 - fillHeight, 14, fillHeight);
             }
         }
 
@@ -128,17 +124,5 @@ public class CopperDistillerScreen extends AbstractContainerScreen<CopperDistill
     @Override
     protected void extractTooltip(GuiGraphicsExtractor extractor, int mouseX, int mouseY) {
         super.extractTooltip(extractor, mouseX, mouseY);
-        if (this.hoveredSlot != null && !this.hoveredSlot.hasItem() && this.menu.slots.indexOf(this.hoveredSlot) < 3) {
-            int idx = this.menu.slots.indexOf(this.hoveredSlot);
-            Component hint = null;
-            switch (idx) {
-                case CopperDistillerBlockEntity.INPUT_SLOT  -> hint = Component.literal("§dInput Slot\n§7Put fermented Wine or Beer here to distill into stronger Spirits.");
-                case CopperDistillerBlockEntity.FUEL_SLOT   -> hint = Component.literal("§6Fuel Slot\n§7Put Coal, Charcoal, or Wood here to heat the distiller.");
-                case CopperDistillerBlockEntity.OUTPUT_SLOT -> hint = Component.literal("§eOutput Slot\n§7Distilled Spirits (high alcohol & quality) will appear here.");
-            }
-            if (hint != null) {
-                extractor.setTooltipForNextFrame(this.font, hint, mouseX, mouseY);
-            }
-        }
     }
 }

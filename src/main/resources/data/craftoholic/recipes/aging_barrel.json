@@ -3,13 +3,12 @@
   "category": "misc",
   "key": {
     "P": "minecraft:oak_planks",
-    "I": "minecraft:iron_ingot",
-    "S": "craftoholic:spigot"
+    "I": "minecraft:iron_ingot"
   },
   "pattern": [
     "PIP",
     "P P",
-    "PSP"
+    "PIP"
   ],
   "result": {
     "count": 1,

@@ -98,21 +98,5 @@ public class FermentationBarrelScreen extends AbstractContainerScreen<Fermentati
     @Override
     protected void extractTooltip(GuiGraphicsExtractor extractor, int mouseX, int mouseY) {
         super.extractTooltip(extractor, mouseX, mouseY);
-        if (this.hoveredSlot != null && !this.hoveredSlot.hasItem() && this.menu.slots.indexOf(this.hoveredSlot) < 7) {
-            int idx = this.menu.slots.indexOf(this.hoveredSlot);
-            Component hint = null;
-            switch (idx) {
-                case FermentationBarrelBlockEntity.WATER_SLOT -> hint = Component.literal("§bWater Bucket Slot\n§7Put a Water Bucket here to fill the tank.");
-                case FermentationBarrelBlockEntity.FRUIT_SLOT -> hint = Component.literal("§cFruit / Grain Slot\n§7Put Apple, Berries, Melon, Chorus Fruit (for Wine)\n§7or Wheat (for Beer) here.");
-                case FermentationBarrelBlockEntity.SUGAR_SLOT -> hint = Component.literal("§eSugar Slot\n§7Put Sugar here to boost alcohol & quality.");
-                case FermentationBarrelBlockEntity.YEAST_SLOT -> hint = Component.literal("§6Yeast Slot\n§7Put Yeast or Nether Yeast here.");
-                case FermentationBarrelBlockEntity.OUTPUT_SLOT -> hint = Component.literal("§dOutput Slot\n§7Finished Wine or Beer will appear here.");
-                case FermentationBarrelBlockEntity.HOPS_SLOT  -> hint = Component.literal("§2Hops Slot (Beer Only!)\n§7Put Fern or Nether Sprouts here.\n§cLeave EMPTY when making Wine!");
-                case FermentationBarrelBlockEntity.BOTTLE_SLOT -> hint = Component.literal("§fGlass Bottle Slot\n§7Put empty Glass Bottles here.");
-            }
-            if (hint != null) {
-                extractor.setTooltipForNextFrame(this.font, hint, mouseX, mouseY);
-            }
-        }
     }
 }

@@ -3,6 +3,7 @@
   "render_type": "minecraft:translucent",
   "textures": {
     "end": "craftoholic:block/barrel_top",
+    "bottom": "craftoholic:block/barrel_bottom",
     "side": "craftoholic:block/barrel_side",
     "airlock": "craftoholic:block/airlock_glass",
     "liquid": "craftoholic:block/airlock_liquid",
@@ -13,7 +14,7 @@
       "from": [0, 0, 0],
       "to": [16, 16, 16],
       "faces": {
-        "down":  { "uv": [0, 0, 16, 16], "texture": "#end" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#bottom" },
         "up":    { "uv": [0, 0, 16, 16], "texture": "#end" },
         "north": { "uv": [0, 0, 16, 16], "texture": "#side" },
         "south": { "uv": [0, 0, 16, 16], "texture": "#side" },
@@ -45,3 +46,4 @@
     }
   ]
 }
+

@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube",
   "textures": {
     "end": "craftoholic:block/barrel_top",
+    "bottom": "craftoholic:block/barrel_bottom",
     "side": "craftoholic:block/barrel_side",
     "particle": "craftoholic:block/barrel_top",
     "glass": "craftoholic:block/airlock_glass"
@@ -11,7 +12,7 @@
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {
-        "down": { "uv": [ 0, 0, 16, 16 ], "texture": "#end" },
+        "down": { "uv": [ 0, 0, 16, 16 ], "texture": "#bottom" },
         "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#end" },
         "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#side" },
         "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#side" },

@@ -3,11 +3,16 @@
   "id": "craftoholic",
   "version": "${version}",
   "name": "Craftoholic",
-  "description": "A vanilla-like Minecraft brewing and alcohol mod.",
+  "description": "A vanilla-like Minecraft brewing, winemaking and alcohol mod. in early developing stages",
   "authors": [
-    "Craftoholic Team"
+    "Runterya"
   ],
-  "contact": {},
+  "contact": {
+    "homepage": "https://modrinth.com/mod/craftoholic",
+    "modrinth": "https://modrinth.com/mod/craftoholic",
+    "sources": "https://github.com/Runteryaa/Craftoholic",
+    "issues": "https://github.com/Runteryaa/Craftoholic/issues"
+  },
   "license": "MIT",
   "icon": "assets/craftoholic/icon.png",
   "environment": "*",
@@ -30,7 +35,7 @@
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",
-    "minecraft": "~${minecraft_version}",
+    "minecraft": ">=1.21.5",
     "java": ">=21",
     "fabric-api": "*"
   }
