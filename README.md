@@ -34,7 +34,3 @@ git clone https://github.com/Runteryaa/Craftoholic.git
 # Build with Gradle
 ./gradlew build
 ```
-
----
-
-*Handcrafted with ❤️ by Runterya.*
